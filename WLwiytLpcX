@@ -1,0 +1,21 @@
+```python
+import random
+
+def check_prime(num):
+    if num < 2:
+        return False
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            return False
+    return True
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+if __name__ == "__main__":
+    random_num = generate_random_number()
+    if check_prime(random_num):
+        print(f"{random_num} is a prime number")
+    else:
+        print(f"{random_num} is not a prime number")
+```
